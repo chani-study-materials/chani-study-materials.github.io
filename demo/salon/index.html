@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>סלון נועה | אתר דוגמה</title>
+<style>
+:root{--c:#c2185b}*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#222;background:#fafafa}
+.demo{background:#222;color:#fff;text-align:center;font-size:13px;padding:6px}
+header{background:var(--c);color:#fff;text-align:center;padding:56px 16px}
+header h1{margin:0 0 8px;font-size:34px}header p{margin:0 0 20px;font-size:18px}
+.btn{display:inline-block;background:#25d366;color:#fff;text-decoration:none;padding:14px 26px;border-radius:30px;font-weight:bold;border:0;font-size:16px;cursor:pointer}
+section{max-width:860px;margin:0 auto;padding:36px 16px}h2{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 1px 6px #0002}.card b{display:block;margin-bottom:6px}
+form{background:#fff;border-radius:12px;padding:20px;box-shadow:0 1px 6px #0002;display:grid;gap:10px}
+input,select{padding:12px;border:1px solid #ccc;border-radius:8px;font-size:16px}
+footer{text-align:center;color:#777;padding:24px;font-size:13px}
+</style></head><body>
+<div class="demo">אתר לדוגמה להמחשה בלבד · פרטי העסק והטלפון הם דמיוניים</div>
+<header><h1>💇 סלון נועה</h1><p>תספורות, צבע וטיפוח בסביבה אישית</p><a class="btn" href="#book">לקביעת תור בוואטסאפ</a></header>
+<section><h2>השירותים שלנו</h2><div class="grid">
+<div class="card"><b>תספורת</b>נשים וילדים</div>
+<div class="card"><b>צבע ופסים</b>ייעוץ והתאמה אישית</div>
+<div class="card"><b>החלקה וטיפול</b>שיער בריא ומבריק</div>
+<div class="card"><b>עיצוב לאירועים</b>סטייל ליום המיוחד</div>
+</div></section>
+<section><h2>למה אנחנו?</h2><div class="grid">
+<div class="card"><b>זמינות מהירה</b>מענה בוואטסאפ תוך שעות ספורות</div>
+<div class="card"><b>מחיר הוגן</b>הצעת מחיר ברורה מראש, בלי הפתעות</div>
+<div class="card"><b>שירות אישי</b>מתאימים את הזמן אליכם</div></div></section>
+<section id="book"><h2>קביעת תור</h2>
+<form id="f"><input id="n" placeholder="שם מלא" required>
+<input id="p" type="tel" placeholder="טלפון" required>
+<select id="s"><option>תספורת</option>
+<option>צבע ופסים</option>
+<option>החלקה וטיפול</option>
+<option>עיצוב לאירועים</option></select>
+<input id="d" type="date" required>
+<button class="btn" type="submit">שלחו בקשה בוואטסאפ</button></form>
+<p style="font-size:13px;color:#777">הטופס פותח הודעת וואטסאפ מוכנה לעסק. בגרסה האמיתית ההודעה מגיעה גם לגיליון ניהול אוטומטי.</p></section>
+<footer>© אתר דוגמה · נבנה כחלק מתיק עבודות · ללא פרטי עסק אמיתיים</footer>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+var t='שלום, אני '+n.value+' ('+p.value+'). אשמח לתור ל'+s.value+' בתאריך '+d.value+'.';
+window.open('https://wa.me/972500000000?text='+encodeURIComponent(t),'_blank');});
+</script></body></html>
